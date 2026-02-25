@@ -1,3 +1,6 @@
-//
-// Created by mill on 25/02/2026.
-//
+#include <stdio.h>
+
+int main() {
+    printf("Bora codar!");
+    return 0;
+}
